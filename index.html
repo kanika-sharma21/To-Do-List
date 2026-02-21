@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Betania+Patmos+In+GDL&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="heading betania-patmos-in-gdl-regular">TODO List</h1>
+
+    <div class="toolbar">
+      <div class="brand">🗒️ <span class="brand-text">My Todos</span></div>
+      <div class="controls">
+        <label class="theme-label">Theme
+          <select id="theme-select" aria-label="Theme selector">
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+            <option value="blue">Ocean</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <form id="task-form" class="task-form">
+      <input id="new-task-input" type="text" placeholder="Add a new task..." autocomplete="off">
+      <input id="new-task-date" type="date" aria-label="Task date">
+      <button id="add-btn" type="submit">Add</button>
+    </form>
+
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
